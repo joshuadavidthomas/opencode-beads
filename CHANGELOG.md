@@ -19,6 +19,7 @@ and this project attempts to adhere to [Semantic Versioning](https://semver.org/
 ## [Unreleased]
 
 ### Changed
+- Synced vendored beads files to v1.5.1
 
 - Synced vendored beads files to v1.4.0-rc.2
 
